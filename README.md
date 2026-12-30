@@ -1,0 +1,22 @@
+# Salla · Windows x64
+
+Distribuez vos supports de cours en Wi-Fi local sans compte et sans Internet pendant la séance.
+
+**[Télécharger l’installateur Windows (.exe)](https://github.com/Uraesh/Salla-Downloads/releases/download/v0.1.0/Salla-Setup.exe)**
+
+[Guide Windows 11 et Android (PDF)](https://github.com/Uraesh/Salla-Downloads/releases/download/v0.1.0/Salla-Windows-Android.pdf) · [Pack portable et installateur (ZIP)](https://github.com/Uraesh/Salla-Downloads/releases/download/v0.1.0/Salla-Windows-x64.zip) · [Empreintes SHA-256](https://github.com/Uraesh/Salla-Downloads/releases/download/v0.1.0/SHA256SUMS)
+
+## Première utilisation
+
+1. Récupérez les fichiers avant de passer hors ligne. Sur le PC Windows x64, vérifiez que WebView2 est disponible.
+2. Ouvrez **Salla-Setup.exe**, consultez la licence et suivez l’assistant. Retrouvez Salla et le guide dans le menu Démarrer. Pour utiliser la version portable, extrayez le ZIP et ouvrez Salla.exe.
+3. Connectez les appareils au même réseau. Suivez le guide pour vérifier puis approuver le certificat local. Ne partagez aucune clé privée.
+4. Créez une séance, importez les fichiers et montrez le QR aux étudiants. Gardez Salla ouvert.
+
+**Pilote 0.1.0** · La capacité Wi-Fi et la compatibilité des appareils sont à vérifier en salle. Cette version ne porte pas de signature Windows Authenticode. Ne contournez pas les protections du système. Dans PowerShell, comparez le résultat de `Get-FileHash .\Salla-Setup.exe` à la valeur publiée dans SHA256SUMS. Une empreinte vérifie l’intégrité du fichier par rapport à la référence.
+
+## Droits
+
+© 2026 Uraesh. Utilisation gratuite. Vous pouvez partager gratuitement le ZIP ou l’installateur officiel complet et intact, y compris par USB. La revente et la modification nécessitent une autorisation écrite, sous réserve de la loi et des licences tierces. Voir la [licence](LICENSE.txt). Les enseignants et étudiants conservent leurs droits sur les contenus de cours.
+
+Pour une demande d’autorisation ou un problème, ouvrez une [demande sur le dépôt officiel](https://github.com/Uraesh/Salla-Downloads/issues). Ne publiez aucun jeton, certificat privé ou document de cours confidentiel.
