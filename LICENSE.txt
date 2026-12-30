@@ -1,0 +1,27 @@
+SALLA — LICENCE D’UTILISATION ET DE PARTAGE DU PILOTE 0.1.0
+© 2026 Uraesh. Tous droits réservés sous réserve des permissions ci-dessous.
+
+Uraesh accorde à chacun une autorisation gratuite, non exclusive et mondiale
+d’installer et d’utiliser le pilote Salla sur ses appareils, notamment pour
+enseigner et étudier, et de consulter ou imprimer le guide fourni.
+
+Vous pouvez transmettre gratuitement à d’autres personnes le pack ZIP officiel
+complet et intact ou l’installateur officiel complet et intact, notamment par
+clé USB. Vous pouvez aussi partager les liens officiels. Conservez les mentions
+d’auteur, la présente licence et les avis relatifs aux composants tiers.
+
+Toute revente de Salla, facturation de sa distribution, modification, diffusion
+d'une copie modifiée, suppression des mentions d'auteur ou redistribution
+séparée des éléments du pack exige l'accord écrit préalable d’Uraesh.
+Aucune autorisation de publier le code source propriétaire ou de présenter
+une version comme officiellement approuvée par Uraesh n’est accordée.
+
+Les exceptions prévues par la loi applicable restent acquises. Les composants
+tiers demeurent soumis à leurs licences respectives, qui prévalent pour ces
+composants. Les supports de cours restent la propriété de leurs titulaires.
+Cette licence ne transfère aucun droit sur les documents partagés dans Salla.
+
+Le pilote est fourni sans garantie de disponibilité ou d’adéquation, dans les
+limites de la loi applicable. Conservez les originaux de vos documents.
+
+Distribution et demandes d’autorisation : https://github.com/Uraesh/Salla-Downloads
