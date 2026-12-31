@@ -1,4 +1,4 @@
-SALLA — LICENCE D’UTILISATION ET DE PARTAGE DU PILOTE 0.1.1
+﻿SALLA — LICENCE D’UTILISATION ET DE PARTAGE DU PILOTE 0.1.2
 © 2026 Uraesh. Tous droits réservés sous réserve des permissions ci-dessous.
 
 Uraesh accorde à chacun une autorisation gratuite, non exclusive et mondiale
