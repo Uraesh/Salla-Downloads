@@ -6,6 +6,14 @@ Distribuez vos supports de cours en Wi-Fi local sans compte et sans Internet pen
 
 [EXE portable](https://github.com/Uraesh/Salla-Downloads/releases/download/v0.1.1/Salla.exe) · [Guide Windows 11 et Android (PDF)](https://github.com/Uraesh/Salla-Downloads/releases/download/v0.1.1/Salla-Windows-Android.pdf) · [Pack portable et installateur (ZIP)](https://github.com/Uraesh/Salla-Downloads/releases/download/v0.1.1/Salla-Windows-x64.zip) · [Empreintes SHA-256](https://github.com/Uraesh/Salla-Downloads/releases/download/v0.1.1/SHA256SUMS)
 
+![Console enseignant](images/console.png)
+
+| Projection en salle | Vue étudiante |
+| --- | --- |
+| ![QR code et code de séance](images/projection.png) | ![Guide téléchargé et intégrité vérifiée](images/etudiant.png) |
+
+Captures de Salla 0.1.1 dans Edge sur Windows 11. Le QR code correspond à une séance locale de démonstration terminée.
+
 ## Première utilisation
 
 1. Récupérez les fichiers avant de passer hors ligne. Sur le PC Windows x64, vérifiez que WebView2 est disponible.
