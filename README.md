@@ -20,6 +20,24 @@ Sur téléphone, l'accès par navigateur nécessite une connexion HTTPS de confi
 
 Cette préversion non signée est destinée aux essais et aux retours utilisateurs. La version stable 0.1.2 reste disponible séparément. Les essais physiques multiappareils restent à compléter.
 
+### Aperçu de Salla 0.2.0
+
+Les captures présentent l'interface de démonstration de la préversion. Les données, les codes et les QR sont fictifs.
+
+**Accueil : une seule application, deux parcours.**
+
+<p align="center">
+  <img src="images/lanceur.png" alt="Accueil de Salla 0.2.0 : créer ou rejoindre une séance" width="740">
+</p>
+
+| Création de séance | Console enseignant |
+| :---: | :---: |
+| <img src="images/nouvelle-session.png" alt="Création de séance dans Salla" width="420"> | <img src="images/console.png" alt="Console enseignant et partage des supports" width="420"> |
+
+| Mode projection | Espace étudiant |
+| :---: | :---: |
+| <img src="images/projection.png" alt="Projection des informations de connexion fictives" width="560"> | <img src="images/etudiant.png" alt="Espace étudiant simulé sur mobile" width="210"> |
+
 ## Version stable 0.1.2
 
 Les liens et le guide ci-dessous concernent uniquement l'ancienne version.
@@ -33,14 +51,6 @@ Les liens et le guide ci-dessous concernent uniquement l'ancienne version.
 Pour passer de 0.1.0 ou 0.1.1 à 0.1.2, fermez Salla et lancez le nouvel installateur sans désinstaller. La recherche de mises à jour depuis le lanceur nécessite Internet. La préversion 0.2.0 se télécharge séparément via les liens ci-dessus. Les EXE ne sont pas signés avec Authenticode.
 
 Salla propose une CA locale ou un profil HTTPS institutionnel avec DNS préparé. Testez votre réseau et vos téléphones avant la séance.
-
-Captures de Salla 0.1.2 lors des essais Chromium sur Windows 11. QR de démonstration en boucle locale, séance terminée. Aucun appareil mobile physique n'a été utilisé.
-
-![Console enseignant](images/console.png)
-
-| Projection en salle | Vue étudiante |
-| --- | --- |
-| ![QR code et code de séance](images/projection.png) | ![Fichier de démonstration vérifié](images/etudiant.png) |
 
 ### Première utilisation de la 0.1.2
 
