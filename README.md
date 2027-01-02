@@ -10,6 +10,14 @@ Distribuez vos supports de cours en Wi-Fi local sans compte distant et sans Inte
 
 
 
+## Préversion Windows x64 0.2.0
+
+**[Télécharger le portable 0.2.0 (ZIP, 7,5 Mo)](https://github.com/Uraesh/Salla-Downloads/releases/download/v0.2.0-preview.1/Salla-0.2.0-preview-Windows-x64.zip)**
+
+[Guide d'utilisation 0.2.0 (PDF)](https://github.com/Uraesh/Salla-Downloads/releases/download/v0.2.0-preview.1/Guide-Salla.pdf) · [Empreintes SHA-256](https://github.com/Uraesh/Salla-Downloads/releases/download/v0.2.0-preview.1/SHA256SUMS) · [Notes de préversion](https://github.com/Uraesh/Salla-Downloads/releases/tag/v0.2.0-preview.1)
+
+Un seul portable permet de choisir le mode Enseignant ou Étudiant. Cette préversion non signée est destinée aux essais Windows x64, avec WebView2. Elle ne remplace pas la version stable 0.1.2. Les essais physiques sur plusieurs appareils restent à compléter; ne contournez aucun avertissement du système ou du navigateur.
+
 ## Mise à jour
 
 Pour passer de 0.1.0 ou 0.1.1 à 0.1.2, fermez Salla et lancez le nouvel installateur sans désinstaller. Pour les versions suivantes, terminez la séance et cliquez sur **Mettre à jour** dans le lanceur. La recherche sur GitHub nécessite Internet. Les EXE ne sont pas signés avec Authenticode.
